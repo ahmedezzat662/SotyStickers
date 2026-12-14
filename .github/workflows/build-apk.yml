@@ -5,7 +5,7 @@ on:
   push:
     branches: [ main ]
     paths:
-      - 'SotiStickers_complete.zip'
+      - 'SotiStickers_complete1.zip'
       - '.github/workflows/build-apk.yml'
   workflow_dispatch:
 
@@ -23,8 +23,8 @@ jobs:
 
       - name: Verify and extract source archive
         run: |
-          test -f SotiStickers_complete.zip
-          unzip -oq SotiStickers_complete.zip
+          test -f SotiStickers_complete1.zip
+          unzip -oq SotiStickers_complete1.zip
 
       - name: Set up JDK 17
         uses: actions/setup-java@v4
